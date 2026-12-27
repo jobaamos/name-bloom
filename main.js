@@ -7,7 +7,8 @@
   if (!window.THREE || !THREE.OrbitControls) return fail();
 
   let renderer;
-  try { renderer = new THREE.WebGLRenderer({ antialias: true }); } catch (e) { return fail(); }
+  try { renderer = new THREE.WebGLRenderer({ antialias: true }); }
+catch (e) { fail(); hint.textContent = '3D graphics error: ' + e.message; return; }
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   document.getElementById('scene').appendChild(renderer.domElement);
 
