@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Name Bloom</title>
+<meta name="claude:search" content="Type a name and watch copies of it in shades of pink gather out of the dark into a 3D ruffled pink flower on a black background. The bud then opens, and you can drag to turn it and zoom. A name flower.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene"></div>
+<div id="panel">
+  <label for="name">Your name</label>
+  <input id="name" maxlength="60" autocomplete="off" placeholder="Type a name">
+  <button id="bloom" type="button">Bloom</button>
+</div>
+<p id="hint" hidden>Drag to turn. Pinch or scroll to zoom.</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="/flower.js"></script>
+<script src="/words.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>
